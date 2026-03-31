@@ -1,0 +1,35 @@
+# Compiled binaries
+myProgram
+myProgram.exe
+*.exe
+*.out
+*.o
+
+# Generated output files
+*.DCT
+*.ppm
+outputs/
+
+# Sample images (large files - don't push unless needed)
+sample_images/
+*.rgb
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compressed files
+*.gz
+*.zip
+tmp.*
+
+# Python cache (if any scripts)
+__pycache__/
+*.py[cod]
